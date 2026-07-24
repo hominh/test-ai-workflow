@@ -15,8 +15,16 @@ API chạy ở `http://localhost:3000`.
 | --- | --- | --- |
 | `GET` | `/health` | Kiểm tra dịch vụ |
 | `GET` | `/tasks` | Danh sách task |
-| `POST` | `/tasks` | Tạo task với JSON `{ "title": "..." }` |
+| `POST` | `/tasks` | Tạo task với JSON `{ "title": "...", "priority": "..." }` |
 | `PATCH` | `/tasks/:id/complete` | Đánh dấu hoàn thành |
+
+`priority` là tùy chọn khi tạo task: `low`, `medium`, hoặc `high`. Nếu bỏ qua, API dùng mặc định là `medium`.
+
+Ví dụ:
+
+```json
+{ "title": "Deploy app", "priority": "high" }
+```
 
 ## Bài thực hành agent đầu tiên
 
