@@ -25,7 +25,7 @@ test("marks an existing task as complete", () => {
 test("accepts a valid task priority", () => {
   const task = createTask({ title: "Deploy app", priority: "low" });
 
-  assert.equal(task.priority, "high");
+  assert.equal(task.priority, "low");
 });
 
 test("rejects an empty task title", () => {
