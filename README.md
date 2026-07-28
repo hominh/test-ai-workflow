@@ -11,12 +11,12 @@ npm start
 
 API chạy ở `http://localhost:3000`.
 
-| Method | Route | Mục đích |
-| --- | --- | --- |
-| `GET` | `/health` | Kiểm tra dịch vụ |
-| `GET` | `/tasks` | Danh sách task |
-| `POST` | `/tasks` | Tạo task với JSON `{ "title": "...", "priority": "..." }` |
-| `PATCH` | `/tasks/:id/complete` | Đánh dấu hoàn thành |
+| Method  | Route                 | Mục đích                                                  |
+| ------- | --------------------- | --------------------------------------------------------- |
+| `GET`   | `/health`             | Kiểm tra dịch vụ                                          |
+| `GET`   | `/tasks`              | Danh sách task                                            |
+| `POST`  | `/tasks`              | Tạo task với JSON `{ "title": "...", "priority": "..." }` |
+| `PATCH` | `/tasks/:id/complete` | Đánh dấu hoàn thành                                       |
 
 `priority` là tùy chọn khi tạo task: `low`, `medium`, hoặc `high`. Nếu bỏ qua, API dùng mặc định là `medium`.
 
@@ -34,3 +34,7 @@ Ví dụ:
 4. Review PR và kiểm tra CI trước khi merge.
 
 Khi đã quen, bước tiếp theo là thêm workflow chỉ đọc để phân tích các lần CI thất bại và mở issue gợi ý cách sửa.
+
+## GitHub workflow practice
+
+All changes should be proposed through a pull request and validated by CI.
